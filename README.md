@@ -1,29 +1,24 @@
-<div align="center">
+# Hi, I'm Muhammad Fareed 👋
+## AI Full Stack Developer | 8+ Years of Experience
 
-  <h2 align="center">Muhammad Fareed - Personal Portfolio</h2>
+I architect and deliver web, mobile and AI-powered software: SaaS products,
+custom CRMs and AI agents that automate business workflows.
 
+### What I do
+- AI-powered applications and intelligent agents
+- Full-stack development with React, Next.js, Node.js and NestJS
+- REST and GraphQL API design
+- Cloud deployment on AWS (EC2, S3) with Docker, PM2 and NGINX
+- Technical leadership, code reviews and solution architecture
 
-<a href="https://awwalfareed.netlify.app"><strong>➥ Live Demo</strong></a>
+### Tech Stack
+**Frontend:** JavaScript, TypeScript, React, Next.js, Angular, React Native, Redux, Tailwind CSS, Material UI
+**Backend:** Node.js, NestJS, Express.js, GraphQL, REST APIs
+**Database:** MongoDB, MySQL, PostgreSQL
+**DevOps:** AWS, DigitalOcean, Docker, CI/CD
+**Testing:** Jest, Mocha, Jasmine
 
-</div>
+### Selected Projects
+- [Walacor](https://aws.amazon.com/marketplace/pp/prodview-n6yuvr2g44wpo): secure data platform
 
-<br />
-
-### Demo Screeshots
-
-![Osama Portfolio Desktop Demo](./public/readme-images/portfolio.png "Desktop Demo")
-
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-- [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-### Run Locally
-
-To run **portfolio** locally, run this command on your git bash:
-
-
-### License
-
-This project is **free to use** and does not contains any license.
+🔗 [Portfolio](https://awwalfareed.netlify.app)
